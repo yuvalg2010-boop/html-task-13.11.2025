@@ -1,0 +1,28 @@
+
+
+form {
+  width: 300px; 
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background-color: #dbd4d4;
+  margin: 0 auto;
+}
+label {
+  display: block; 
+  font-weight: bold;
+  color: #231d9d;
+  margin: 5px;
+}
+input{
+    width: 100%;
+}
+
+input[type="submit"] {
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer
+
+}
